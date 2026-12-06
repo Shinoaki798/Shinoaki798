@@ -42,6 +42,7 @@ B.A.Sc. Computer Engineering + PEY Co-op<br>
 <img src="https://img.shields.io/badge/Python-000000?style=flat-square&logo=python&logoColor=white">
 <img src="https://img.shields.io/badge/PyTorch-000000?style=flat-square&logo=pytorch&logoColor=white">
 <img src="https://img.shields.io/badge/TypeScript-000000?style=flat-square&logo=typescript&logoColor=white">
+<img src="https://img.shields.io/badge/Java-000000?style=flat-square&logo=openjdk&logoColor=white">
 <img src="https://img.shields.io/badge/Verilog-white?style=flat-square&color=eee&labelColor=999">
 <img src="https://img.shields.io/badge/Nios_V_asm-white?style=flat-square&color=eee&labelColor=999">
 <img src="https://img.shields.io/badge/React-000000?style=flat-square&logo=react&logoColor=white">
