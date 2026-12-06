@@ -69,6 +69,28 @@ Cross-sectional stock selection on Alpha158 features with LightGBM, built around
 <p><strong>DE1-SoC 4X Strategy Game</strong> <code>C</code> <code>Nios V asm</code> <code>FPGA</code><br>
 A Civilization-style 4X game on an FPGA dev board, written from scratch: 320&times;240 grid world, PS/2 mouse and keyboard, turn logic and combat, rendered straight to VGA with no graphics library.<br>
 <a href="https://github.com/Shinoaki798/civilization">[View Source]</a></p>
+<br>
+<h2>Archives <sub><sub>SS / TE</sub></sub></h2>
+<table role="presentation">
+<tr>
+<td width="50%" valign="top">
+<strong>Silicon & Systems (SS)</strong><br>
+<ul>
+<li>FPGA Order-Matching Engine <code>HW</code><br><sub>Verilog · LFSR feeds, bid/ask window, match FSM</sub></li>
+<li>Reversi Bot in C<br><sub>Game-tree search · 3rd of 400+</sub></li>
+<li>Interactive OpenStreetMap Map<br><sub>C++ · team lead, architecture</sub></li>
+</ul>
+</td>
+<td width="50%" valign="top">
+<strong>Tools & Experiments (TE)</strong><br>
+<ul>
+<li><a href="https://github.com/Shinoaki798/epubReader">epubReader</a> <code>WEB</code><br><sub>EPUB/TXT reader, LAN server for phones</sub></li>
+<li><a href="https://github.com/Shinoaki798/andrew-an-site">andrew-an-site</a><br><sub>React 19 · R3F · Cloudflare Workers</sub></li>
+<li><a href="https://github.com/Shinoaki798/Tier">Tier</a><br><sub>3D visualisation experiments</sub></li>
+</ul>
+</td>
+</tr>
+</table>
 </td>
 </tr>
 </table>
