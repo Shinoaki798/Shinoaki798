@@ -1,6 +1,6 @@
 <div align="center">
 <h1>Junlei (Andrew) An</h1>
-<p>Machine Learning | LLMs · Quantitative ML · ML Systems</p>
+<p>Machine Learning | LLMs · ML Systems</p>
 <hr>
 </div>
 
@@ -33,7 +33,6 @@ B.A.Sc. Computer Engineering + PEY Co-op<br>
 <h3>Focus</h3>
 <img src="https://img.shields.io/badge/LLM_Pretraining-white?style=flat-square&color=white&labelColor=black">
 <img src="https://img.shields.io/badge/Deep_Learning-white?style=flat-square&color=white&labelColor=black">
-<img src="https://img.shields.io/badge/Quant_ML-white?style=flat-square&color=white&labelColor=black">
 <img src="https://img.shields.io/badge/ML_Systems-white?style=flat-square&color=white&labelColor=black">
 <br><br>
 <h3>Tech Stack</h3>
@@ -44,7 +43,6 @@ B.A.Sc. Computer Engineering + PEY Co-op<br>
 <img src="https://img.shields.io/badge/pandas-000000?style=flat-square&logo=pandas&logoColor=white">
 <img src="https://img.shields.io/badge/scikit--learn-000000?style=flat-square&logo=scikitlearn&logoColor=white">
 <img src="https://img.shields.io/badge/LightGBM-white?style=flat-square&color=eee&labelColor=999">
-<img src="https://img.shields.io/badge/Qlib-white?style=flat-square&color=eee&labelColor=999">
 <img src="https://img.shields.io/badge/C++-000000?style=flat-square&logo=cplusplus&logoColor=white">
 <img src="https://img.shields.io/badge/C-000000?style=flat-square&logo=c&logoColor=white">
 <img src="https://img.shields.io/badge/Java-000000?style=flat-square&logo=openjdk&logoColor=white">
@@ -54,7 +52,7 @@ B.A.Sc. Computer Engineering + PEY Co-op<br>
 <img src="https://img.shields.io/badge/Git-000000?style=flat-square&logo=git&logoColor=white">
 </td>
 <td valign="top" width="65%">
-<h2>Selected Projects <sub><sub>ML · QUANT · SYSTEMS</sub></sub></h2>
+<h2>Selected Projects <sub><sub>ML · SYSTEMS</sub></sub></h2>
 
 <p><strong>1939 — The Shape of a Knowledge Boundary</strong> <code>PyTorch</code> <code>LLM Pretraining</code><br>
 One decoder-only Transformer trained from scratch on U.S. newspaper text that stops at 1939-06-30, then used as a measuring instrument: which post-cutoff concepts can the model still reach, can the boundary be run backwards into a passage dater and a contamination estimator, and how much of 1939&ndash;45 was already implied by the mid-1939 press. RNN &rarr; LSTM &rarr; GRU baselines and a KenLM n-gram floor; bootstrap CIs throughout.<br>
