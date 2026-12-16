@@ -59,14 +59,6 @@ B.A.Sc. Computer Engineering + PEY Co-op<br>
 <p><strong>1939 — The Shape of a Knowledge Boundary</strong> <code>PyTorch</code> <code>LLM Pretraining</code><br>
 One decoder-only Transformer trained from scratch on U.S. newspaper text that stops at 1939-06-30, then used as a measuring instrument: which post-cutoff concepts can the model still reach, can the boundary be run backwards into a passage dater and a contamination estimator, and how much of 1939&ndash;45 was already implied by the mid-1939 press. RNN &rarr; LSTM &rarr; GRU baselines and a KenLM n-gram floor; bootstrap CIs throughout.<br>
 <a href="https://github.com/Shinoaki798/1939">[View Source]</a></p>
-<hr>
-<p><strong>Proteus — A-share ML Stock Selection</strong> <code>Python</code> <code>Qlib</code> <code>LightGBM</code><br>
-Cross-sectional stock selection on Alpha158 features with LightGBM, built around anti-leakage and pre-commitment discipline, running a paper-trading pipeline. Held-out RankIC &asymp; 0.062, after-cost IR +0.348. The public repo is the reproducible Qlib baseline harness.<br>
-<a href="https://github.com/Shinoaki798/qlib">[Baseline Harness]</a></p>
-<hr>
-<p><strong>Hegemony 2060</strong> <code>TypeScript</code> <code>WebGL</code> <code>Game Engine</code><br>
-A four-faction near-future strategy game. Deterministic pure-TypeScript engine (same state, orders and seed &rarr; same result) with a seven-phase simultaneous-turn resolver, typed hidden information, AI opponents, a 10,000-game balance simulator and a WebGL globe client. 82k lines, 1,300+ tests, 214 logged design decisions. Heading for Steam.<br>
-<a href="https://anjunlei.com">[Project Page]</a></p>
 <br>
 <h2>Archives <sub><sub>SS / TE</sub></sub></h2>
 <table role="presentation">
